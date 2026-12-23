@@ -2,7 +2,7 @@
 <html lang="zh-Hant" class="light">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>中級英文1 單字背誦卡 | 285 詞完整收錄</title>
     <!-- iOS Safari「加入主畫面」 -->
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -49,6 +49,8 @@
         body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
         #toast { bottom: calc(1.5rem + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px))); }
         button, select, input, textarea { -webkit-tap-highlight-color: transparent; }
+        /* 背單字快速連點時不要觸發雙擊放大縮小 */
+        html, body, button, a, input, select, textarea, #cardWrapper, #flashcard { touch-action: manipulation; }
         @media (prefers-reduced-motion: reduce) {
             .transform-style-3d { transition: none; }
         }
